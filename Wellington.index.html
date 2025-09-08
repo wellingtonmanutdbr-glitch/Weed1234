@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prof. Wellington Ferreira — Conteúdos</title>
+  <meta name="description" content="Site do professor Wellington Ferreira — cursos, materiais e contato." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#9aa4b2; --glass: rgba(255,255,255,0.04);
+      --radius:14px; --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071026 0%, #0b1220 100%); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    .container{max-width:var(--maxw);margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#38bdf8);display:flex;align-items:center;justify-content:center;font-weight:700;color:#021126}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:0.95rem}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:28px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:var(--radius);padding:22px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin-top:10px;line-height:1.5}
+    .cta{margin-top:18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#021126;text-decoration:none;font-weight:600}
+    .right-card{padding:18px}
+    .profile{display:flex;gap:12px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:10px;background:linear-gradient(180deg,#0ea5a4,#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:#021126}
+    .small{font-size:0.9rem;color:var(--muted)}
+    /* Courses */
+    .section{margin-top:28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .course{padding:16px;border-radius:12px;background:var(--card);}
+    .course h3{margin:0 0 6px 0;font-size:1.02rem}
+    .course p{margin:0;color:var(--muted);font-size:0.92rem}
+    .resources{display:flex;flex-direction:column;gap:10px}
+    .resource{display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:10px;background:var(--glass)}
+    footer{margin-top:34px;padding:18px;border-radius:12px;background:transparent;color:var(--muted);text-align:center}
+    /* Responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:600px){.grid{grid-template-columns:1fr}.container{padding:16px;margin:20px auto}}
+    /* Tiny utilities */
+    .muted{color:var(--muted)}
+    .mb-8{margin-bottom:8px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.03);color:inherit}
+    .flex{display:flex;gap:10px;align-items:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">WF</div>
+        <div>
+          <div style="font-weight:700">Prof. Wellington Ferreira</div>
+          <div class="small">Aulas | Materiais | Treinamentos</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#cursos">Cursos</a>
+        <a href="#materiais">Materiais</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card">
+        <h1>Bem-vindo(a)! Aprenda Lean Manufacturing, Jidoka e JIT</h1>
+        <p class="lead">Aulas práticas, material para download e exercícios. Acesse os cursos, baixe apostilas e entre em contato para turmas e consultorias.</p>
+        <div class="cta">
+          <a class="btn" href="#materiais">Ver Materiais</a>
+          <a class="btn" style="margin-left:10px;background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--muted);" href="#contato">Contato</a>
+        </div>
+
+        <div class="section">
+          <h3 class="mb-8">Destaques</h3>
+          <div class="resources">
+            <div class="resource"><div>Prova: Lean, Jidoka e JIT (PDF)</div><div><a href="#" class="small">Download</a></div></div>
+            <div class="resource"><div>Apostila: Fluxo de Valor (PDF)</div><div><a href="#" class="small">Download</a></div></div>
+            <div class="resource"><div>Video: Exemplo de Kaizen</div><div><a href="#" class="small">Assistir</a></div></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card right-card">
+        <div class="profile">
+          <div class="avatar">WF</div>
+          <div>
+            <div style="font-weight:700">Prof. Wellington Ferreira</div>
+            <div class="small">Itabissuma — Instrutor de Qualidade e Produção Enxuta</div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <div class="small mb-8">Próxima turma:</div>
+          <div class="card" style="padding:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);">
+            <div style="font-weight:700">Lean Básico — Online</div>
+            <div class="small">Inscrições abertas. Vagas limitadas.</div>
+            <div style="margin-top:10px"><a class="btn" href="#contato">Inscrever-se</a></div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px">
+          <div class="small mb-8">Contato rápido</div>
+          <div class="small">Email: <a href="mailto:seuemail@dominio.com">seuemail@dominio.com</a></div>
+          <div class="small">WhatsApp: <a href="https://wa.me/55119XXXXXXX">(11) 9XXXX-XXXX</a></div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="cursos" class="section">
+      <div class="card">
+        <h2>Meus Cursos</h2>
+        <p class="muted">Cursos organizados para iniciantes e profissionais.</p>
+        <div class="grid" style="margin-top:14px">
+          <div class="course">
+            <h3>Lean Manufacturing — Básico</h3>
+            <p>Princípios, 7 desperdícios, fluxos e ferramentas essenciais.</p>
+          </div>
+          <div class="course">
+            <h3>Jidoka e Controle de Qualidade</h3>
+            <p>Autonomação, paradas, inspeção e prevenção de defeitos.</p>
+          </div>
+          <div class="course">
+            <h3>Just in Time e Kanban</h3>
+            <p>Produzir no tempo certo, reduzir estoques e uso de cartões Kanban.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materiais" class="section">
+      <div class="card">
+        <h2>Materiais para download</h2>
+        <p class="muted">Apostilas, provas e slides para estudo.</p>
+        <div style="margin-top:12px">
+          <div class="resource"><div>Apostila Lean — PDF</div><div><a href="#">Download</a></div></div>
+          <div class="resource" style="margin-top:8px"><div>Prova: Lean/Jidoka/JIT — PDF</div><div><a href="#">Download</a></div></div>
+          <div class="resource" style="margin-top:8px"><div>Slides da aula — ZIP</div><div><a href="#">Download</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <div class="card">
+        <h2>Fale comigo</h2>
+        <p class="muted">Preencha o formulário abaixo ou use o WhatsApp/email para contato.</p>
+        <form onsubmit="event.preventDefault(); alert('Obrigado! Mensagem simulada — configure um backend ou email link para enviar de verdade.');">
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <input placeholder="Seu nome" required />
+            <input placeholder="Seu email" required />
+          </div>
+          <div style="margin-top:10px"><textarea placeholder="Mensagem" rows="4" required></textarea></div>
+          <div style="margin-top:10px"><button class="btn">Enviar</button></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Prof. Wellington Ferreira — Todos os direitos reservados.</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
